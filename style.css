@@ -76,6 +76,8 @@ nav a.active {
 main{
     max-width: 1040px;
     margin: 14px auto 0;
+    display: grid;
+    gap: 14px;
 }
 .hero{
     display: grid;
@@ -151,4 +153,59 @@ h1{
     object-fit: cover;
     object-position: top;
     display: block;
+}
+
+/* About Section */
+/* Part 1 */
+
+.about{
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 30px;
+    padding: 28px 34px;
+}
+
+.label{
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #8b7cf0;
+}
+
+.about h2{
+    font-size: 1.35rem;
+    line-height: 1.35;
+    margin-top: 6px;
+}
+
+.about-body p{
+    color: #626273;
+}
+
+/* Part 2 */
+/* Infor List */
+
+.about-info{
+    list-style: none;
+    margin-top: 18px;
+    display: grid;
+    gap: 8px;
+}
+
+.about-info li{
+    background: rgba(255,255,255,.55);
+    border: 1px solid #fff;
+    border-radius: 14px;
+    padding: 10px 14px;
+    font-size: 13px;
+}
+
+.about-info span{
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #8b7cf0;
+    text-transform: uppercase;
+    letter-spacing: .06em;
 }
