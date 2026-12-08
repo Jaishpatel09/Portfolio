@@ -5,27 +5,25 @@
     padding: 0;
 }
 
-body{
-    font-family: 'Inter',system-ui,sans-serif;
+body {
+    font-family: 'Inter', system-ui, sans-serif;
     color: #14141f;
     min-height: 100vh;
     padding: 20px 16px;
     background: linear-gradient(160deg, #e9e9ef, #f6f6fa 45%, #e4e4ec);
 }
 
-.glass{
-    background: linear-gradient(
-        135deg,
-        rgba(255,255,255,.6),
-        rgba(255,255,255,.22) 
-    );
+.glass {
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, .6),
+            rgba(255, 255, 255, .22));
 
-    backdrop-filter: blur(18px)
-                     saturate(150%);
-    border: 1px solid rgba(255,255,255,.85);
-    box-shadow: inset 1px 1px 3px #fff, 0 10px 30px rgba(80,80,120,.09);
-    border-radius: 22px;                 
+    backdrop-filter: blur(18px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, .85);
+    box-shadow: inset 1px 1px 3px #fff, 0 10px 30px rgba(80, 80, 120, .09);
+    border-radius: 22px;
 }
+
 .navbar {
     max-width: 1040px;
     margin: 0 auto;
@@ -35,12 +33,13 @@ body{
     align-items: center;
 }
 
-nav ul{
+nav ul {
     display: flex;
     gap: 6px;
     list-style: none;
 }
-nav a{
+
+nav a {
     display: block;
     padding: 7px 13px;
     border-radius: 99px;
@@ -55,31 +54,32 @@ nav a.active {
     color: #14141f;
 }
 
-.logo{
+.logo {
     font-weight: 700;
     text-decoration: none;
     color: inherit;
 }
 
-.btn-light{
+.btn-light {
     padding: 11px 22px;
     border-radius: 99px;
     font-weight: 600;
     font-size: 13px;
     text-decoration: none;
     color: inherit;
-    background: rgba(255,255,255,.7);
+    background: rgba(255, 255, 255, .7);
     border: 1px solid#fff;
 }
 
 /* Hero Section  */
-main{
+main {
     max-width: 1040px;
     margin: 14px auto 0;
     display: grid;
     gap: 14px;
 }
-.hero{
+
+.hero {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
@@ -88,42 +88,43 @@ main{
 }
 
 .hello {
-    font-size: 12px;
+    font-size: 18px;
     font-weight: 700;
     letter-spacing: .08em;
     text-transform: uppercase;
     color: #8b7cf0;
 }
 
-h1{
-    font-size: clamp(2.3rem, 5.5vw, 3.6rem);
+h1 {
+    font-size: clamp(2rem, 4.5vw, 2.8rem);
     line-height: 1.15;
     letter-spacing: -.03em;
 }
 
-.role{
-    font-size: clamp(1.3rem, 3vw, 1.9rem);
-    font-weight: 600;
-    background: linear-gradient(90deg#a478e8, #6f9cf5);
+.role {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 700;
+    margin: 6px 0 14px;
+    background: linear-gradient(90deg, #8b5cf6, #3b82f6, #06b6d4);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
 }
 
-.intro{
-    color:#626273;
+.intro {
+    color: #626273;
     max-width: 420px;
     margin: 14px 0 24px;
 }
 
 /* Button and Photo */
-.hero-btns{
+.hero-btns {
     display: flex;
     gap: 12px;
     flex-wrap: wrap;
 }
 
-.btn-dark{
+.btn-dark {
     padding: 11px 22px;
     border-radius: 99px;
     font-weight: 600;
@@ -133,21 +134,23 @@ h1{
     color: #fff;
 }
 
-.hero-photo{
+.hero-photo {
     display: flex;
     justify-content: center;
 }
 
-.photo-frame{
+.photo-frame {
     width: 100%;
     max-width: 340px;
     aspect-ratio: 4/5;
     border-radius: 70px 40px 20px 20px;
     overflow: hidden;
     border: 2px solid#fff;
-    background: linear-gradient(140deg, rgba(255,255,255,.75),rgba(205,196,245,.45));
-    box-shadow: 0 20px 40px rgba(110,100,170,.15);
-}.photo-frame img{
+    background: linear-gradient(140deg, rgba(255, 255, 255, .75), rgba(205, 196, 245, .45));
+    box-shadow: 0 20px 40px rgba(110, 100, 170, .15);
+}
+
+.photo-frame img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -158,14 +161,14 @@ h1{
 /* About Section */
 /* Part 1 */
 
-.about{
+.about {
     display: grid;
     grid-template-columns: 1fr 1.4fr;
     gap: 30px;
     padding: 28px 34px;
 }
 
-.label{
+.label {
     font-size: 12px;
     font-weight: 700;
     letter-spacing: .08em;
@@ -173,35 +176,35 @@ h1{
     color: #8b7cf0;
 }
 
-.about h2{
+.about h2 {
     font-size: 1.35rem;
     line-height: 1.35;
     margin-top: 6px;
 }
 
-.about-body p{
+.about-body p {
     color: #626273;
 }
 
 /* Part 2 */
 /* Infor List */
 
-.about-info{
+.about-info {
     list-style: none;
     margin-top: 18px;
     display: grid;
     gap: 8px;
 }
 
-.about-info li{
-    background: rgba(255,255,255,.55);
+.about-info li {
+    background: rgba(255, 255, 255, .55);
     border: 1px solid #fff;
     border-radius: 14px;
     padding: 10px 14px;
     font-size: 13px;
 }
 
-.about-info span{
+.about-info span {
     display: block;
     font-size: 11px;
     font-weight: 700;
