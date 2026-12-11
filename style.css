@@ -429,6 +429,8 @@ h1 {
     gap: 10px;
 }
 .contact-chip{
+    display: inline-flex;
+    align-items: center;
     text-decoration: none;
     font-size: 13px;
     font-weight: 600;
