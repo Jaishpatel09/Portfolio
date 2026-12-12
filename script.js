@@ -9,6 +9,7 @@ menuBtn.addEventListener("click",()=>{
 nav.querySelectorAll("a").forEach((link)=>{
     link.addEventListener("click",()=>{
         nav.classList.remove("open");
+        menuBtn.textContent = "☰";
     });
 });
 
@@ -30,3 +31,24 @@ internalLinks.forEach((anchor)=>{
     });
 });
 
+// Active NavBar Scroll-Spy
+const sections = document.querySelectorAll("section[id] , header[id]");
+const allNavLinks = document.querySelectorAll("nav a");
+
+window.addEventListener("scroll",()=>{
+    let currentId = "home";
+
+    sections.forEach((section)=>{
+        const sectionTop = section.offsetTop - 130;
+        if(window.scrollY >= sectionTop){
+            currentId = section.getAttribute("id");
+        }
+    });
+
+    allNavLinks.forEach((link)=>{
+        link.classList.remove("active");
+        if(link.getAttribute("href") === `#${currentId}`){
+            link.classList.add("active");
+        }
+    });
+});
