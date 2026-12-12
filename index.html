@@ -214,10 +214,12 @@
                     </a>
                 </div>
             </div>
-            <form class="contact-form" id="contactForm">
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Your Email" required>
-                <textarea rows="4" placeholder="Your Message...." required></textarea>
+            <form class="contact-form" action="https://api.web3forms.com/submit" id="contactForm" method="POST">
+                <input type="hidden" name="access_key" value="527b3d6a-9bc1-45fb-b4cd-e8c15c0a5ae3">
+                <input type="hidden" name="subject" value="New Message from Jaish Patel Portfolio">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="4" placeholder="Your Message....." required></textarea>
                 <button type="submit" class="btn-dark">Send Message ↗</button>
             </form>
         </section>

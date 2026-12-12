@@ -52,3 +52,38 @@ window.addEventListener("scroll",()=>{
         }
     });
 });
+
+// Contact Form sub
+
+const contactForm = document.getElementById("contactForm");
+if(contactForm){
+    contactForm.addEventListener("submit",async function(e){
+        e.preventDefault();
+
+        const submitBtn = contactForm.querySelector("button");
+        const originalText = submitBtn.textContent;
+
+        submitBtn.textContent = "Sending...";
+
+        const formData = new FormData(contactForm);
+
+        try{
+            const response = await fetch("https://api.web3forms.com/submit",{
+                method: "POST",
+                body: formData
+            });
+            if(response.ok){
+                submitBtn.textContent = "Message Sent! ✓";
+                contactForm.reset();
+            } else {
+                submitBtn.textContent = "Failed! Try Again";
+            }
+        } catch(error){
+            submitBtn.textContent = "Network Error!";
+        }
+
+         setTimeout(()=>{
+            submitBtn.textContent = originalText;
+        },3000);
+    });
+}
